@@ -1,0 +1,7 @@
+#Configuração da CLI
+vault_path:
+temp_dir:
+target:
+ssh:
+gdrive:
+cleanup_on_success:
